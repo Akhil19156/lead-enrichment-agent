@@ -42,7 +42,6 @@ lead-enrichment-agent/
 │
 ├── requirements.txt
 ├── .gitignore
-├── .env
 └── README.md
 ```
 
@@ -63,7 +62,7 @@ lead-enrichment-agent/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Akhil19156/lead-enrichment-agent.git
 cd lead-enrichment-agent
 ```
 
