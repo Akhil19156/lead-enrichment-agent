@@ -1,0 +1,592 @@
+{
+  "generated_at": "2026-12-27T15:35:46.698033+00:00",
+  "total_companies": 3,
+  "successful_companies": 3,
+  "failed_companies": 0,
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "processed_at": "2026-12-27T15:32:49.082732+00:00",
+      "crawl": {
+        "pages_crawled": 6,
+        "pages_with_content": 6,
+        "page_failures": 0,
+        "pages": [
+          {
+            "url": "https://www.postman.com/",
+            "status": 200,
+            "title": "API engineering for your agents",
+            "public_links": [
+              {
+                "text": "Follow Postman on LinkedIn",
+                "url": "https://www.linkedin.com/company/postman-platform",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://www.postman.com/company/contact-sales/",
+            "status": 200,
+            "title": "Contact Our Sales Team & Get Started | Postman",
+            "public_links": [
+              {
+                "text": "help@postman.com",
+                "url": "mailto:help@postman.com",
+                "context": "Looking for support? Visit the Postman Support Center or email help@postman.com"
+              },
+              {
+                "text": "Follow Postman on LinkedIn",
+                "url": "https://www.linkedin.com/company/postman-platform",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://www.postman.com/company/about-postman/",
+            "status": 200,
+            "title": "About Postman",
+            "public_links": [
+              {
+                "text": "info@postman.com",
+                "url": "mailto:info@postman.com",
+                "context": "+1 415 796 6470\ninfo@postman.com"
+              },
+              {
+                "text": "info-jp@postman.com",
+                "url": "mailto:info-jp@postman.com",
+                "context": "+81-3-6843-3777\ninfo-jp@postman.com"
+              },
+              {
+                "text": "Follow Postman on LinkedIn",
+                "url": "https://www.linkedin.com/company/postman-platform",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://www.postman.com/company/contact-us/",
+            "status": 200,
+            "title": "Contact Us | Postman",
+            "public_links": [
+              {
+                "text": "info@postman.com",
+                "url": "mailto:info@postman.com",
+                "context": "Email info@postman.com"
+              },
+              {
+                "text": "info-jp@postman.com",
+                "url": "mailto:info-jp@postman.com",
+                "context": "+81-3-6843-3777\ninfo-jp@postman.com"
+              },
+              {
+                "text": "Follow Postman on LinkedIn",
+                "url": "https://www.linkedin.com/company/postman-platform",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://www.postman.com/company/press-media/",
+            "status": 200,
+            "title": "Press and Media | Postman",
+            "public_links": [
+              {
+                "text": "Connect with Abhinav on LinkedIn →",
+                "url": "https://www.linkedin.com/in/abhinavasthana",
+                "context": "Follow Abhinav on Twitter →\nConnect with Abhinav on LinkedIn →"
+              },
+              {
+                "text": "Connect with Ankit on LinkedIn →",
+                "url": "https://www.linkedin.com/in/ankit-sobti",
+                "context": "Follow Ankit on Twitter →\nConnect with Ankit on LinkedIn →"
+              },
+              {
+                "text": "Connect with Abhijit on LinkedIn →",
+                "url": "https://in.linkedin.com/in/abhijitkane",
+                "context": "Follow Abhijit on Twitter →\nConnect with Abhijit on LinkedIn →"
+              },
+              {
+                "text": "Follow Postman on LinkedIn",
+                "url": "https://www.linkedin.com/company/postman-platform",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://www.postman.com/company/careers/",
+            "status": 200,
+            "title": "Careers | Postman",
+            "public_links": [
+              {
+                "text": "here",
+                "url": "mailto:accommodations@postman.com?subject=Accommodations%20Request&body=Hello%2C%20%0A%0AHow%20can%20we%20accommodate%20your%20needs%3F%0A%0APlease%20include%20your%20location.%0A%0AWe%20will%20respond%20to%20you%20within%2048%20hours.%0A%0ARegards%2C%20%0APostman%20People%20Ops%20Team",
+                "context": "If you have a disability or special need that requires accommodations during the hiring process, please let us know early by emailing us here. This address is only for accommodation requests. Please do not send resumes, applications, or expressions of interest in a position to this email, as they wi"
+              },
+              {
+                "text": "Follow Postman on LinkedIn",
+                "url": "https://www.linkedin.com/company/postman-platform",
+                "context": ""
+              }
+            ],
+            "error": null
+          }
+        ]
+      },
+      "preprocessing": {
+        "tokenizer": "cl100k_base (approximate)",
+        "max_tokens": 4000,
+        "total_tokens": 3996,
+        "pages_included": 5,
+        "page_details": [
+          {
+            "url": "https://www.postman.com/",
+            "tokens": 558
+          },
+          {
+            "url": "https://www.postman.com/company/contact-sales/",
+            "tokens": 176
+          },
+          {
+            "url": "https://www.postman.com/company/about-postman/",
+            "tokens": 1023
+          },
+          {
+            "url": "https://www.postman.com/company/contact-us/",
+            "tokens": 421
+          },
+          {
+            "url": "https://www.postman.com/company/press-media/",
+            "tokens": 1822
+          }
+        ]
+      },
+      "intelligence": {
+        "company_name": "Postman",
+        "company_overview": "Postman is an API platform for building and using APIs. The Postman API Platform delivers high productivity for developers, great quality for APIs, and airtight governance for organizations across the world.",
+        "overview_evidence": [
+          {
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "quote": "Postman is an API platform for building and using APIs."
+          },
+          {
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "quote": "The Postman API Platform delivers high productivity for developers, great quality for APIs, and airtight governance for organizations across the world."
+          }
+        ],
+        "target_audience": [
+          "developers and companies"
+        ],
+        "target_audience_evidence": [
+          {
+            "audience": "developers and companies",
+            "source_url": "https://www.postman.com/",
+            "quote": "Trusted by over 50 million developers and 500,000 companies."
+          }
+        ],
+        "contact_emails": [
+          "help@postman.com",
+          "info-jp@postman.com",
+          "info@postman.com"
+        ],
+        "contact_email_evidence": [
+          {
+            "email": "help@postman.com",
+            "source_url": "https://www.postman.com/company/contact-sales/",
+            "quote": "Looking for support? Visit the Postman Support Center or email help@postman.com"
+          },
+          {
+            "email": "info-jp@postman.com",
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "quote": "+81-3-6843-3777\ninfo-jp@postman.com"
+          },
+          {
+            "email": "info@postman.com",
+            "source_url": "https://www.postman.com/company/about-postman/",
+            "quote": "+1 415 796 6470\ninfo@postman.com"
+          }
+        ],
+        "leadership": [],
+        "confidence_score": 0.7
+      },
+      "confidence_method": "Evidence-coverage heuristic; not a calibrated probability.",
+      "llm_usage": {
+        "model": "openai/gpt-oss-120b",
+        "attempts": 1,
+        "prompt_tokens": 5220,
+        "completion_tokens": 1129,
+        "total_tokens": 6349
+      },
+      "estimated_cost_usd": null,
+      "error": null
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "processed_at": "2026-12-27T15:33:05.529230+00:00",
+      "crawl": {
+        "pages_crawled": 6,
+        "pages_with_content": 6,
+        "page_failures": 0,
+        "pages": [
+          {
+            "url": "https://supabase.com/",
+            "status": 200,
+            "title": "Supabase | The Postgres Development Platform",
+            "public_links": [],
+            "error": null
+          },
+          {
+            "url": "https://supabase.com/contact/sales",
+            "status": 200,
+            "title": "Contact Sales & Request a Demo | Supabase",
+            "public_links": [],
+            "error": null
+          },
+          {
+            "url": "https://supabase.com/solutions/innovation-teams",
+            "status": 200,
+            "title": "The Production Backend for AI-Built Applications | Supabase",
+            "public_links": [],
+            "error": null
+          },
+          {
+            "url": "https://supabase.com/company",
+            "status": 200,
+            "title": "One of the world's fastest-growing open source communities | Supabase",
+            "public_links": [],
+            "error": null
+          },
+          {
+            "url": "https://supabase.com/contact-us",
+            "status": 200,
+            "title": "Contact Us | Supabase",
+            "public_links": [
+              {
+                "text": "legal@supabase.com",
+                "url": "mailto:legal@supabase.com",
+                "context": "Legal\nlegal@supabase.com\n\nFor general legal inquiries."
+              },
+              {
+                "text": "privacy@supabase.com",
+                "url": "mailto:privacy@supabase.com",
+                "context": "Privacy\nprivacy@supabase.com\n\nFor questions about personal data, data subject rights requests, GDPR/CCPA inquiries, or how Supabase processes personal information."
+              },
+              {
+                "text": "abuse@supabase.com",
+                "url": "mailto:abuse@supabase.com",
+                "context": "Abuse & Acceptable Use\nabuse@supabase.com\n\nTo report suspected violations of our Acceptable Use Policy, including spam, phishing, malware, or unlawful activity involving Supabase services."
+              },
+              {
+                "text": "security@supabase.com",
+                "url": "mailto:security@supabase.com",
+                "context": "Security\nsecurity@supabase.com\n\nTo responsibly disclose potential security vulnerabilities or report suspected security incidents involving Supabase infrastructure or services."
+              },
+              {
+                "text": "help-events@supabase.com",
+                "url": "mailto:help-events@supabase.com",
+                "context": "Events\nhelp-events@supabase.com\n\nFor hackathon or event sponsorship requests. While we can't sponsor every event, we'd love to hear about yours. We'll follow up if it's a good fit."
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://supabase.com/support",
+            "status": 200,
+            "title": "Help & Support | Supabase",
+            "public_links": [],
+            "error": null
+          }
+        ]
+      },
+      "preprocessing": {
+        "tokenizer": "cl100k_base (approximate)",
+        "max_tokens": 4000,
+        "total_tokens": 3980,
+        "pages_included": 6,
+        "page_details": [
+          {
+            "url": "https://supabase.com/",
+            "tokens": 697
+          },
+          {
+            "url": "https://supabase.com/contact/sales",
+            "tokens": 113
+          },
+          {
+            "url": "https://supabase.com/solutions/innovation-teams",
+            "tokens": 1933
+          },
+          {
+            "url": "https://supabase.com/company",
+            "tokens": 624
+          },
+          {
+            "url": "https://supabase.com/contact-us",
+            "tokens": 469
+          },
+          {
+            "url": "https://supabase.com/support",
+            "tokens": 149
+          }
+        ]
+      },
+      "intelligence": {
+        "company_name": "Supabase",
+        "company_overview": "Supabase offers a fully managed Postgres database platform that includes built‑in authentication, real‑time data sync, storage, edge functions and vector search. It provides instant auto‑generated REST APIs and integrates with popular frameworks such as React, Next.js and Flutter.",
+        "overview_evidence": [
+          {
+            "source_url": "https://supabase.com/",
+            "quote": "Every project is a full Postgres database, the world's most trusted relational database."
+          },
+          {
+            "source_url": "https://supabase.com/",
+            "quote": "Instant ready-to-use REST APIs Use one or all."
+          }
+        ],
+        "target_audience": [
+          "fast-growing companies",
+          "enterprises",
+          "citizen developers",
+          "AI builders"
+        ],
+        "target_audience_evidence": [
+          {
+            "audience": "fast-growing companies",
+            "source_url": "https://supabase.com/",
+            "quote": "Trusted by fast-growing companies worldwide"
+          },
+          {
+            "audience": "enterprises",
+            "source_url": "https://supabase.com/solutions/innovation-teams",
+            "quote": "Why Enterprises Choose Supabase for AI Development"
+          },
+          {
+            "audience": "citizen developers",
+            "source_url": "https://supabase.com/solutions/innovation-teams",
+            "quote": "Empower your citizen developers to build functional prototypes"
+          },
+          {
+            "audience": "AI builders",
+            "source_url": "https://supabase.com/solutions/innovation-teams",
+            "quote": "Supabase powers every major AI builder."
+          }
+        ],
+        "contact_emails": [
+          "abuse@supabase.com",
+          "help-events@supabase.com",
+          "legal@supabase.com",
+          "privacy@supabase.com",
+          "security@supabase.com"
+        ],
+        "contact_email_evidence": [
+          {
+            "email": "abuse@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "quote": "Abuse & Acceptable Use\nabuse@supabase.com\n\nTo report suspected violations of our Acceptable Use Policy, including spam, phishing, malware, or unlawful activity involving Supabase services."
+          },
+          {
+            "email": "help-events@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "quote": "Events\nhelp-events@supabase.com\n\nFor hackathon or event sponsorship requests. While we can't sponsor every event, we'd love to hear about yours. We'll follow up if it's a good fit."
+          },
+          {
+            "email": "legal@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "quote": "Legal\nlegal@supabase.com\n\nFor general legal inquiries."
+          },
+          {
+            "email": "privacy@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "quote": "Privacy\nprivacy@supabase.com\n\nFor questions about personal data, data subject rights requests, GDPR/CCPA inquiries, or how Supabase processes personal information."
+          },
+          {
+            "email": "security@supabase.com",
+            "source_url": "https://supabase.com/contact-us",
+            "quote": "Security\nsecurity@supabase.com\n\nTo responsibly disclose potential security vulnerabilities or report suspected security incidents involving Supabase infrastructure or services."
+          }
+        ],
+        "leadership": [],
+        "confidence_score": 0.8
+      },
+      "confidence_method": "Evidence-coverage heuristic; not a calibrated probability.",
+      "llm_usage": {
+        "model": "openai/gpt-oss-120b",
+        "attempts": 3,
+        "prompt_tokens": 10380,
+        "completion_tokens": 2854,
+        "total_tokens": 13234
+      },
+      "estimated_cost_usd": null,
+      "error": null
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "success",
+      "processed_at": "2026-12-27T15:35:12.889539+00:00",
+      "crawl": {
+        "pages_crawled": 5,
+        "pages_with_content": 5,
+        "page_failures": 0,
+        "pages": [
+          {
+            "url": "https://vapi.ai/",
+            "status": 200,
+            "title": "Vapi - Build Advanced Voice AI Agents",
+            "public_links": [
+              {
+                "text": "LinkedIn",
+                "url": "https://www.linkedin.com/company/vapi-ai",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://vapi.ai/sales",
+            "status": 200,
+            "title": "Contact Sales - VAPI",
+            "public_links": [
+              {
+                "text": "LinkedIn",
+                "url": "https://www.linkedin.com/company/vapi-ai",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://vapi.ai/careers",
+            "status": 200,
+            "title": "VAPI - Careers",
+            "public_links": [
+              {
+                "text": "LinkedIn",
+                "url": "https://www.linkedin.com/company/vapi-ai",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://vapi.ai/pricing",
+            "status": 200,
+            "title": "Vapi - Build Advanced Voice AI Agents",
+            "public_links": [
+              {
+                "text": "LinkedIn",
+                "url": "https://www.linkedin.com/company/vapi-ai",
+                "context": ""
+              }
+            ],
+            "error": null
+          },
+          {
+            "url": "https://vapi.ai/customers",
+            "status": 200,
+            "title": "Vapi Customers",
+            "public_links": [
+              {
+                "text": "LinkedIn",
+                "url": "https://www.linkedin.com/company/vapi-ai",
+                "context": ""
+              }
+            ],
+            "error": null
+          }
+        ]
+      },
+      "preprocessing": {
+        "tokenizer": "cl100k_base (approximate)",
+        "max_tokens": 4000,
+        "total_tokens": 2752,
+        "pages_included": 5,
+        "page_details": [
+          {
+            "url": "https://vapi.ai/",
+            "tokens": 604
+          },
+          {
+            "url": "https://vapi.ai/sales",
+            "tokens": 152
+          },
+          {
+            "url": "https://vapi.ai/careers",
+            "tokens": 551
+          },
+          {
+            "url": "https://vapi.ai/pricing",
+            "tokens": 935
+          },
+          {
+            "url": "https://vapi.ai/customers",
+            "tokens": 514
+          }
+        ]
+      },
+      "intelligence": {
+        "company_name": "Vapi",
+        "company_overview": "Vapi provides a unified platform that enables businesses to build, test, deploy, and manage voice AI agents. The platform offers orchestration, real-time monitoring, and enterprise‑grade configurability while handling the underlying telephony infrastructure.",
+        "overview_evidence": [
+          {
+            "source_url": "https://vapi.ai/",
+            "quote": "One platform for all your voice agents."
+          },
+          {
+            "source_url": "https://vapi.ai/",
+            "quote": "Orchestration, real-time monitoring, and enterprise‑grade configurability built for scale."
+          }
+        ],
+        "target_audience": [
+          "builders",
+          "enterprises",
+          "teams that need reliability, scale, and support"
+        ],
+        "target_audience_evidence": [
+          {
+            "audience": "builders",
+            "source_url": "https://vapi.ai/",
+            "quote": "Voice agents for builders"
+          },
+          {
+            "audience": "enterprises",
+            "source_url": "https://vapi.ai/",
+            "quote": "Built for Enterprises"
+          },
+          {
+            "audience": "teams that need reliability, scale, and support",
+            "source_url": "https://vapi.ai/sales",
+            "quote": "Vapi Scale is built for teams that need reliability, scale, and support."
+          }
+        ],
+        "contact_emails": [],
+        "contact_email_evidence": [],
+        "leadership": [
+          {
+            "name": "Jason Mitura",
+            "role": "VP of Software Development",
+            "linkedin_url": null,
+            "source_url": "https://vapi.ai/",
+            "evidence_quote": "Jason Mitura\nVP of Software Development"
+          }
+        ],
+        "confidence_score": 0.8
+      },
+      "confidence_method": "Evidence-coverage heuristic; not a calibrated probability.",
+      "llm_usage": {
+        "model": "openai/gpt-oss-120b",
+        "attempts": 1,
+        "prompt_tokens": 3987,
+        "completion_tokens": 1452,
+        "total_tokens": 5439
+      },
+      "estimated_cost_usd": null,
+      "error": null
+    }
+  ]
+}
